@@ -49,3 +49,6 @@ The chatbot is built with a **rule-based architecture** that doesn't require AI 
 - Basic percentage calculations for savings planning
 - Expense categorization guidance
 - Budget allocation recommendations
+
+  Topics:
+  chatbot, budget, financial-planning, python, offline-ai
